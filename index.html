@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض أعمالي - Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+    <!-- ======================================= -->
+    <!-- TODO 2: شريط التنقل                     -->
+    <!-- ======================================= -->
+    <nav class="navbar">
+        <div class="logo">معرض أعمالي</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link">الرئيسية</a></li>
+            <li><a href="#skills" class="nav-link">المهارات</a></li>
+            <li><a href="#projects" class="nav-link">المشاريع</a></li>
+            <li><a href="#contact" class="nav-link">تواصل معي</a></li>
+        </ul>
+    </nav>
+
+    <!-- ======================================= -->
+    <!-- TODO 3: القسم الرئيسي (Hero)            -->
+    <!-- ======================================= -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="greeting">مرحباً، أنا</span>
+            <h1 class="hero-title">سندس الرملاوي</h1>
+            <h2 class="hero-subtitle">مطوّرة واجهات أمامية (Front-End)</h2>
+            <p class="hero-desc">أصمم تجارب ويب جميلة ومتجاوبة ومتحركة باستخدام تقنيات CSS الحديثة.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">شاهد أعمالي</a>
+                <a href="#contact" class="btn btn-secondary">تواصل معي</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======================================= -->
+    <!-- TODO 4 & 6: قسم المهارات                -->
+    <!-- ======================================= -->
+    <section id="skills" class="skills-section">
+        <div class="section-header">
+            <h2>مهاراتي</h2>
+            <p>التقنيات والأدوات التي أعمل بها</p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="icon">🖥</div>
+                <h3>HTML5</h3>
+                <p>وسوم دلالية وإمكانية الوصول</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🎨</div>
+                <h3>CSS3</h3>
+                <p>الحركات، Grid، Flexbox</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">⚡</div>
+                <h3>JavaScript</h3>
+                <p>ES6+، والتعامل مع DOM</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🛠</div>
+                <h3>Git &amp; GitHub</h3>
+                <p>إدارة الإصدارات والعمل الجماعي</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">📱</div>
+                <h3>التصميم المتجاوب</h3>
+                <p>البدء بتصميم الهاتف أولاً</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="icon">🌟</div>
+                <h3>Bootstrap</h3>
+                <p>بناء الواجهات بسرعة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================= -->
+    <!-- TODO 5 & 6: قسم المشاريع                -->
+    <!-- ======================================= -->
+    <section id="projects" class="projects-section">
+        <div class="section-header">
+            <h2>مشاريعي</h2>
+            <p>بعض أعمالي الحديثة</p>
+        </div>
+
+        <div class="projects-grid">
+            <!-- مشروع 1 -->
+            <div class="project-card">
+                <div class="project-img-placeholder">المشروع 1</div>
+                <div class="project-overlay">
+                    <h3>لوحة تحكم متجر إلكتروني</h3>
+                    <p>HTML، CSS، JavaScript</p>
+                    <a href="#" class="btn btn-primary">عرض المشروع</a>
+                </div>
+            </div>
+
+            <!-- مشروع 2 -->
+            <div class="project-card">
+                <div class="project-img-placeholder">المشروع 2</div>
+                <div class="project-overlay">
+                    <h3>تطبيق الطقس</h3>
+                    <p>JavaScript، الربط مع API</p>
+                    <a href="#" class="btn btn-primary">عرض المشروع</a>
+                </div>
+            </div>
+
+            <!-- مشروع 3 -->
+            <div class="project-card">
+                <div class="project-img-placeholder">المشروع 3</div>
+                <div class="project-overlay">
+                    <h3>صفحة تعريفية لتطبيق جوال</h3>
+                    <p>HTML، CSS، Bootstrap</p>
+                    <a href="#" class="btn btn-primary">عرض المشروع</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================= -->
+    <!-- TODO 6: قسم تواصل معي                   -->
+    <!-- ======================================= -->
+    <section id="contact" class="contact-section">
+        <div class="section-header">
+            <h2>تواصل معي</h2>
+            <p>لا تتردد في التواصل معي للتعاون أو لمجرد دردشة ودية</p>
+        </div>
+
+        <div class="contact-links">
+            <a href="mailto:student@example.com" class="contact-btn">البريد الإلكتروني</a>
+            <a href="https://github.com" target="_blank" class="contact-btn">GitHub</a>
+            <a href="https://linkedin.com" target="_blank" class="contact-btn">LinkedIn</a>
+            <a href="https://twitter.com" target="_blank" class="contact-btn">Twitter</a>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <p>صُمّم بحركات CSS خالصة | جامعة الأقصى - تصميم وإدارة مواقع الإنترنت 1</p>
+    </footer>
+
+</body>
+</html>
